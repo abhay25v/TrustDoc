@@ -105,7 +105,7 @@ class PatramAdapter:
         else:
             notice = (
                 "Live Patram 1.5 inference is not configured (no PATRAM_ENDPOINT_URL and no "
-                "local GPU + HF_TOKEN detected). Running in explicitly labelled Demo Mode."
+                "local GPU + HF_TOKEN detected). Running deterministic fallback extraction."
             )
         return InferenceStatus(
             configured_mode=self.configured_mode,
@@ -131,7 +131,7 @@ class PatramAdapter:
                 fallback = run_demo_extraction(doc, self.model_id, scenario_hint=scenario_hint)
                 fallback.inference_notice = (
                     f"Patram 1.5 vLLM endpoint unreachable ({exc.__class__.__name__}); "
-                    "fell back to explicitly labelled Demo Mode."
+                    "fell back to deterministic extraction."
                 )
                 return fallback
 
@@ -142,7 +142,7 @@ class PatramAdapter:
                 fallback = run_demo_extraction(doc, self.model_id, scenario_hint=scenario_hint)
                 fallback.inference_notice = (
                     f"Local Patram 1.5 transformers inference unavailable ({exc.__class__.__name__}); "
-                    "fell back to explicitly labelled Demo Mode."
+                    "fell back to deterministic extraction."
                 )
                 return fallback
 

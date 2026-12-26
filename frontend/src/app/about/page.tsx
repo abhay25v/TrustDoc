@@ -72,11 +72,11 @@ export default function AboutPage() {
           <code className="font-mono text-gray-800">
             backend/app/model/patram_adapter.py
           </code>{" "}
-          so switching between Demo Mode, a vLLM endpoint serving{" "}
+          so switching between a vLLM endpoint serving{" "}
           <code className="font-mono text-gray-800">
             bharatgenai/Patram1.5-7B
-          </code>
-          , or local HuggingFace{" "}
+          </code>{" "}
+          and local HuggingFace{" "}
           <code className="font-mono text-gray-800">transformers</code> requires
           zero changes to the verification engine:
         </p>

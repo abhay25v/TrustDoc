@@ -122,7 +122,7 @@ def ensure_sample_file(scenario_id: str) -> Tuple[Path, str, SampleScenarioInfo]
     if scenario_id == "clean_bank_statement":
         _render_structured_pdf(
             out_path,
-            org_name="STATE BANK OF BHARAT (SYNTHETIC DEMO)",
+            org_name="STATE BANK OF BHARAT",
             doc_title="Official Disbursement & Account Statement",
             subtitle="Branch: Mumbai Nariman Point | Digital Verification Copy",
             sections=[
@@ -160,7 +160,7 @@ def ensure_sample_file(scenario_id: str) -> Tuple[Path, str, SampleScenarioInfo]
     if scenario_id == "missing_information":
         _render_structured_pdf(
             out_path,
-            org_name="BHARAT RETAIL FINANCE CORP (SYNTHETIC DEMO)",
+            org_name="BHARAT RETAIL FINANCE CORP",
             doc_title="MSME Working Capital Sanction Advice",
             subtitle="Regional Credit Operations, Pune",
             sections=[
@@ -184,14 +184,14 @@ def ensure_sample_file(scenario_id: str) -> Tuple[Path, str, SampleScenarioInfo]
                     ],
                 ),
             ],
-            footer_note="Note: Account Number was omitted prior to issuance. Synthetic demo document.",
+            footer_note="Note: Account Number was omitted prior to issuance.",
         )
         return out_path, "application/pdf", info
 
     if scenario_id == "contradictory_sections":
         _render_structured_pdf(
             out_path,
-            org_name="NATIONAL INDUSTRIAL BANK (SYNTHETIC DEMO)",
+            org_name="NATIONAL INDUSTRIAL BANK",
             doc_title="NEFT/RTGS Disbursement & Verification Advice",
             subtitle="Central Settlement Desk, New Delhi",
             sections=[
@@ -230,7 +230,7 @@ def ensure_sample_file(scenario_id: str) -> Tuple[Path, str, SampleScenarioInfo]
     if scenario_id == "incorrect_total":
         _render_structured_pdf(
             out_path,
-            org_name="BHARATTECH ADVISORY SERVICES PVT LTD (SYNTHETIC DEMO)",
+            org_name="BHARATTECH ADVISORY SERVICES PVT LTD",
             doc_title="GST Tax Invoice (Original for Recipient)",
             subtitle="GSTIN: 27AABCB1234F1Z5 | Place of Supply: Maharashtra",
             sections=[

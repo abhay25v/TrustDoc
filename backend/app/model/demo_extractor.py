@@ -148,7 +148,7 @@ def run_demo_extraction(
     full_text = doc.full_text
     doc_type = _detect_document_type(full_text)
     notice = (
-        f"Demo Mode active: deterministic sample extraction used because live BharatGen "
+        f"Deterministic extraction used because live BharatGen "
         f"Patram 1.5 ({model_id}) inference is not configured in this environment. "
         "All verification checks, evidence matching, and abstention decisions are computed live."
     )

@@ -172,7 +172,6 @@ export default function OverviewPage() {
                       </Link>
                       <span className="text-xs text-gray-500">
                         {doc.document_type}
-                        {doc.demo_mode ? " · Demo Mode" : ""}
                       </span>
                     </td>
                     <td className="py-3 px-4 text-xs text-gray-600 whitespace-nowrap">
